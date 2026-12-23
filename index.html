@@ -8,14 +8,14 @@
 <meta property="og:description" content="Nirmal NR, business analyst and product owner in Bengaluru with 5+ years in e-commerce, payments and data platforms. Strong at vibe coding and prompt engineering.">
 <meta property="og:type" content="website">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#141414">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,400..800&family=Kalam:wght@700&display=swap">
 <style>
-:root{color-scheme:light dark;--sheet:light-dark(#fff,#0d1236);--ink:light-dark(#12163a,#eceeff);--soft:light-dark(#474c74,#b4b9e6);--yellow:#ffe04a;--g:clamp(16px,5vw,72px)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:dark;--sheet:#212121;--ink:#f4f4f2;--soft:#b9b9b5;--line:#3d3d3b;--yellow:#ffe04a;--g:clamp(16px,5vw,72px)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:#2438d8;color:#fff;font:400 clamp(16px,.55vw + 13px,20px)/1.5 "Anek Latin",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:#141414;color:#fff;font:400 clamp(16px,.55vw + 13px,20px)/1.5 "Anek Latin",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,p,ul{margin:0}ul{padding:0;list-style:none}
 h2{font-weight:750;font-size:clamp(32px,min(5vw,9svh),72px);line-height:1.02;letter-spacing:-.015em;text-wrap:balance}
 a{color:inherit;text-underline-offset:.18em}
@@ -30,7 +30,7 @@ main{position:relative;z-index:1}
 <canvas id="board" aria-hidden="true"></canvas>
 
 <style>
-nav{position:fixed;inset:0 0 auto;z-index:3;height:56px;padding-inline:var(--g);display:flex;align-items:center;justify-content:space-between;gap:16px;background:#2438d8;font-weight:600}
+nav{position:fixed;inset:0 0 auto;z-index:3;height:56px;padding-inline:var(--g);display:flex;align-items:center;justify-content:space-between;gap:16px;background:#141414;font-weight:600}
 nav a{display:inline-flex;align-items:center;height:44px;text-decoration:none}
 nav a:hover{text-decoration:underline}
 nav div{display:flex;gap:clamp(14px,3vw,34px)}
@@ -53,8 +53,8 @@ h1{font-weight:800;font-stretch:88%;font-size:min(20vw,15svh);line-height:.86;le
 .hero p{font-size:1.12em;max-width:26em}
 .go{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
 .go a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;font-weight:650;text-decoration:none;border:2px solid #fff}
-.go a:first-child{background:var(--yellow);border-color:var(--yellow);color:#12163a}
-.go a:hover{background:#fff;border-color:#fff;color:#12163a}
+.go a:first-child{background:var(--yellow);border-color:var(--yellow);color:#161616}
+.go a:hover{background:#fff;border-color:#fff;color:#161616}
 @media (min-width:640px) and (min-aspect-ratio:11/10){
   .pin{display:flex;align-items:center;padding-block:56px 0}
   .txt{width:41%;max-width:640px}
@@ -63,12 +63,15 @@ h1{font-weight:800;font-stretch:88%;font-size:min(20vw,15svh);line-height:.86;le
   h1{font-size:min(14.5vw,33svh,300px);line-height:.8}
   h1 span{display:block}
 }
+@media (max-height:620px) and (max-aspect-ratio:11/10){
+  .txt{font-size:15px;line-height:1.4}.txt h2{font-size:28px}.txt p{margin-top:8px}.hero p{font-size:1em}.go{margin-top:12px}.pin{padding-bottom:8px}
+}
 @media (max-height:480px) and (min-aspect-ratio:11/10){
   .txt{font-size:15px;line-height:1.4}.txt h2{font-size:27px}.txt p{margin-top:8px}.hero p{font-size:1em}h1{font-size:25svh}.go{margin-top:12px}.go a{min-height:44px;padding-inline:16px}
 }
 </style>
 
-<section class="scene hero" data-f="hero" data-c="#2438d8">
+<section class="scene hero" data-f="hero" data-c="#141414">
   <div class="pin"><div class="txt">
     <h1><span>Nirmal</span> <span>NR</span></h1>
     <p>Business analyst and product owner in Bengaluru, with 5+ years in e-commerce, payments and data platforms. I’m also strong at vibe coding and prompt engineering.</p>
@@ -76,14 +79,14 @@ h1{font-weight:800;font-stretch:88%;font-size:min(20vw,15svh);line-height:.86;le
   </div></div>
 </section>
 
-<section class="scene" data-f="lanes" data-c="#2438d8">
+<section class="scene" data-f="lanes" data-c="#141414" style="height:210svh">
   <div class="pin"><div class="txt">
     <h2>I turn scattered requests into an ordered plan</h2>
     <p>Right now that means 3 client accounts and 3 concurrent projects across the US, APAC and EMEA. I own each one from discovery and requirements to testing and release.</p>
   </div></div>
 </section>
 
-<section class="scene" id="skills" data-f="ba" data-c="#1c2bb0">
+<section class="scene" id="skills" data-f="ba" data-c="#1b1912">
   <div class="pin"><div class="txt">
     <h2>Business analysis</h2>
     <p>I run client workshops, interviews and walkthroughs, then write BRDs, FRDs, user stories and process flows that stay traceable from request to release.</p>
@@ -91,7 +94,7 @@ h1{font-weight:800;font-stretch:88%;font-size:min(20vw,15svh);line-height:.86;le
   </div></div>
 </section>
 
-<section class="scene" data-f="po" data-c="#a3154f">
+<section class="scene" data-f="po" data-c="#1e1518">
   <div class="pin"><div class="txt">
     <h2>Product ownership</h2>
     <p>I rank backlogs in Jira by business value, complexity and client deadlines, so the highest-value features ship first.</p>
@@ -99,7 +102,7 @@ h1{font-weight:800;font-stretch:88%;font-size:min(20vw,15svh);line-height:.86;le
   </div></div>
 </section>
 
-<section class="scene" data-f="pay" data-c="#2438d8">
+<section class="scene" data-f="pay" data-c="#1d1711">
   <div class="pin"><div class="txt">
     <h2>Payments and integrations</h2>
     <p>I led a Stripe e-commerce integration from scope to go-live, defining the checkout flows, edge cases, acceptance criteria and test scenarios.</p>
@@ -107,7 +110,7 @@ h1{font-weight:800;font-stretch:88%;font-size:min(20vw,15svh);line-height:.86;le
   </div></div>
 </section>
 
-<section class="scene" data-f="data" data-c="#00616e">
+<section class="scene" data-f="data" data-c="#121b17">
   <div class="pin"><div class="txt">
     <h2>Data and dashboards</h2>
     <p>I specify RaaS-based ETL extractions from external systems, map and validate the fields, and define the metrics clients track. My Python is at working-knowledge level.</p>
@@ -115,7 +118,7 @@ h1{font-weight:800;font-stretch:88%;font-size:min(20vw,15svh);line-height:.86;le
   </div></div>
 </section>
 
-<section class="scene" id="ai" data-f="ai" data-c="#1c2bb0" style="height:200svh">
+<section class="scene" id="ai" data-f="ai" data-c="#171717" style="height:200svh">
   <div class="pin"><div class="txt">
     <h2>Vibe coding and prompt engineering</h2>
     <p>I’m strong at both. I take a product from idea to working app by building it with AI: a stock portfolio tool and a personal stylist app so far.</p>
@@ -124,7 +127,7 @@ h1{font-weight:800;font-stretch:88%;font-size:min(20vw,15svh);line-height:.86;le
   </div></div>
 </section>
 
-<section class="scene" data-f="team" data-c="#a3154f">
+<section class="scene" data-f="team" data-c="#1c1c1c">
   <div class="pin"><div class="txt">
     <h2>Delivery and people</h2>
     <p>I connect clients, engineering, QA and design without direct authority, present plans and trade-offs to client executives, and mentor junior BAs and interns.</p>
@@ -132,7 +135,7 @@ h1{font-weight:800;font-stretch:88%;font-size:min(20vw,15svh);line-height:.86;le
   </div></div>
 </section>
 
-<section class="scene" data-f="roll" data-c="#2438d8" style="height:200svh">
+<section class="scene" data-f="roll" data-c="#141414" style="height:200svh">
   <div class="pin"><div class="txt">
     <h2>Live in 26 countries, with 16 more to come</h2>
     <p>I own an HCM analytics dashboard for Fortune 50 clients: one shared core, adapted to each EMEA market. Every note is a country. Outlined notes are still in the pipeline.</p>
@@ -146,11 +149,11 @@ h1{font-weight:800;font-stretch:88%;font-size:min(20vw,15svh);line-height:.86;le
 .job header p:first-of-type{color:var(--ink);font-weight:650;font-size:1.12em}
 .job h3{font-weight:750;font-size:clamp(28px,3.4vw,46px);line-height:1.04;letter-spacing:-.012em;text-wrap:balance}
 .job h4{margin:0 0 6px;font-size:1.12em;font-weight:700}
-.job li{padding-block:11px;border-top:1px solid light-dark(#d5d8ee,#2c3370);text-wrap:pretty}
+.job li{padding-block:11px;border-top:1px solid var(--line);text-wrap:pretty}
 .job .cols{display:grid;gap:28px clamp(24px,4vw,56px)}
 @media(min-width:900px){.job{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}.job.big{grid-template-columns:minmax(0,1fr)}.job .cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
-<section class="jobs" id="experience" data-f="stream" data-c="#1c2bb0">
+<section class="jobs" id="experience" data-f="stream" data-c="#141414">
   <h2 class="sr">Experience</h2>
   <article class="job big">
     <header><h3>Business Analyst and Product Owner</h3><p>Maseke Inc. (BAY-PAC)</p><p>August 2022 to present</p></header>
@@ -188,7 +191,7 @@ h1{font-weight:800;font-stretch:88%;font-size:min(20vw,15svh);line-height:.86;le
   </article>
 </section>
 
-<section class="scene" id="project" data-f="stock" data-c="#00616e">
+<section class="scene" id="project" data-f="stock" data-c="#121b17">
   <div class="pin"><div class="txt">
     <h2>Stock Pick Portfolio</h2>
     <p>My own AI-based portfolio analysis tool, taken from idea to MVP. I defined the problem, target user and scope, designed the data pipeline and UI, then built it on Gemini edge functions with AI-assisted development.</p>
@@ -196,7 +199,7 @@ h1{font-weight:800;font-stretch:88%;font-size:min(20vw,15svh);line-height:.86;le
   </div></div>
 </section>
 
-<section class="scene" data-f="look" data-c="#a3154f">
+<section class="scene" data-f="look" data-c="#1e1518">
   <div class="pin"><div class="txt">
     <h2>Personal stylist app</h2>
     <p>A mobile app I created that works as a personal stylist. I vibe coded it using Claude.</p>
@@ -204,15 +207,15 @@ h1{font-weight:800;font-stretch:88%;font-size:min(20vw,15svh);line-height:.86;le
 </section>
 
 <style>
-.creds{background:var(--yellow);color:#12163a;padding:clamp(56px,9vw,120px) var(--g)}
+.creds{background:var(--sheet);color:var(--ink);padding:clamp(56px,9vw,120px) var(--g)}
 .creds>div{max-width:1240px;margin:auto;display:grid;gap:48px clamp(32px,7vw,110px)}
 .creds h2{font-size:clamp(32px,4.4vw,60px)}
-.creds li{padding-block:14px;border-top:2px solid #12163a}
+.creds li{padding-block:14px;border-top:1px solid var(--line);color:var(--soft)}
 .creds ul{margin-top:22px}
-.creds b{display:block;font-weight:700;font-size:1.25em;line-height:1.2}
+.creds b{display:block;color:var(--ink);font-weight:700;font-size:1.25em;line-height:1.2}
 @media(min-width:760px){.creds>div{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
-<section class="creds" data-f="rest" data-c="#a3154f">
+<section class="creds" data-f="rest" data-c="#1a1a1a">
   <div>
     <div><h2>Certifications</h2><ul>
       <li><b>Certified SAFe® Agilist</b></li>
@@ -232,7 +235,7 @@ h1{font-weight:800;font-stretch:88%;font-size:min(20vw,15svh);line-height:.86;le
 .end{height:auto}.end .pin{position:relative}
 .end .mail{display:inline-block;margin-top:18px;font-weight:650;font-size:clamp(18px,1.9vw,27px);overflow-wrap:anywhere}
 </style>
-<section class="scene end" id="contact" data-f="tick" data-c="#2438d8">
+<section class="scene end" id="contact" data-f="tick" data-c="#141414">
   <div class="pin"><div class="txt">
     <h2>I work across time zones</h2>
     <p>I’m based in Bengaluru, India, and work with clients in the US, APAC and EMEA.</p>
@@ -260,20 +263,19 @@ const T=N.length;N.forEach((n,i)=>{n.i=i;n.o=(i*17)%T});
 
 const cv=document.getElementById('board'),cx=cv.getContext('2d'),nav=document.getElementById('nav');
 const secs=[...document.querySelectorAll('[data-f]')],hero=secs[0];
-const wideQ=matchMedia('(min-width:640px) and (min-aspect-ratio:11/10)'),calmQ=matchMedia('(prefers-reduced-motion:reduce)'),darkQ=matchMedia('(prefers-color-scheme:dark)');
+const wideQ=matchMedia('(min-width:640px) and (min-aspect-ratio:11/10)'),calmQ=matchMedia('(prefers-reduced-motion:reduce)');
 const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),lp=(a,b,t)=>a+(b-a)*t,es=t=>t<.5?4*t*t*t:1-((-2*t+2)**3)/2;
 const mix=(a,b,t)=>[lp(a[0],b[0],t),lp(a[1],b[1],t),lp(a[2],b[2],t)],rgb=c=>`rgb(${c.map(Math.round).join()})`;
 const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
 
-let W,H,CH,M,S,wide,K=[],dark;
+let W,H,CH,M,S,wide,K=[];
 function measure(){
   W=document.documentElement.clientWidth;H=hero.firstElementChild.clientHeight;CH=cv.clientHeight;M=Math.min(W,H);wide=wideQ.matches;
   const dpr=Math.min(devicePixelRatio||1,2);cv.width=Math.round(W*dpr);cv.height=Math.round(CH*dpr);cx.setTransform(dpr,0,0,dpr,0,0);
   const g=cl(W*.05,16,72);
   if(wide){const w=Math.min(W-2*g,1500),l=(W-w)/2;S={x:l+w*.47,y:76,w:w*.53,h:H-104}}
   else{const w=Math.min(W-2*g,640);S={x:(W-w)/2,y:66,w,h:Math.max(H*.48,H-370)-66}}
-  dark=document.documentElement.dataset.theme==='dark'||(document.documentElement.dataset.theme!=='light'&&darkQ.matches);
-  K=secs.map(e=>{const r=e.getBoundingClientRect(),a=r.top+scrollY;return{e,f:e.dataset.f,a,b:Math.max(a,a+r.height-H),h:r.height,c:hex(e.dataset.c).map(v=>dark?v*.5:v)}});
+  K=secs.map(e=>{const r=e.getBoundingClientRect(),a=r.top+scrollY;return{e,f:e.dataset.f,a,b:Math.max(a,a+r.height-H),h:r.height,c:hex(e.dataset.c)}});
 }
 
 // ---------- Formations: where each note sits in each section. p = progress through the section, t = seconds.
@@ -287,7 +289,9 @@ const PERM=[4,2,5,0,3,1];
 const F={
   hero(n,p,t){const r=Math.sqrt((n.o+.5)/T),an=n.o*2.39996+t*.06+p*1.6,m=Math.min(S.w,S.h),hi=n.g===4&&n.k<2,s=m*(hi?.3:.17+.12*n.d);
     return{x:S.x+S.w/2+Math.cos(an)*r*(S.w-s)*.5,y:S.y+S.h/2+Math.sin(an)*r*(S.h-s)*.5,w:s,h:s,r:(n.a-.5)*(hi?.4:.9)+Math.sin(t*.4+n.b*7)*.06,z:hi?4.5:n.d*4,tint:hi?1:0}},
-  lanes(n){const c=n.o%3,r=n.o/3|0,w=S.w/3,h=S.h/14;return{x:S.x+w*(c+.5),y:S.y+h*(r+.5),w:w*.9,h:h*.8,r:0,z:1,lab:h>27?1:0}},
+  // Rows never get shorter than 31px, so every skill stays readable; on short screens the list rolls as you scroll
+  lanes(n,p){const c=n.o%3,r=n.o/3|0,w=S.w/3,h=Math.max(S.h/14,31),over=h*14-S.h,y=S.y+h*(r+.5)-over*p,e=over>1?cl(Math.min(y-S.y,S.y+S.h-y)/(h*.5)):1;
+    return{x:S.x+w*(c+.5),y,w:w*.94,h:h*.86,r:0,z:1,al:e}},
   ba:focus(0,k=>{const c=S.h>S.w*.95?2:3,r=k/c|0,q=r%2?c-1-k%c:k%c;return grid(r*c+q,c,6/c,.82)}),
   po:focus(1,(k,p)=>{const h=S.h/6,q=es(cl(p*1.9)),i=lp(PERM[k],k,q),m=Math.sin(q*Math.PI);
     return{x:S.x+S.w/2+(k%2?1:-1)*m*S.w*.05,y:S.y+h*(i+.5),w:S.w*.9,h:h*.8,r:(k%2?1:-1)*(m*.07+(1-q)*.03)}}),
@@ -314,28 +318,32 @@ let font=0;const cache={};
 function layout(label,q){
   const key=label+q;if(cache[key])return cache[key];
   cx.font='700 40px Kalam,"Comic Sans MS",cursive';const mw=s=>cx.measureText(s).width/40;
-  if(q>2)return cache[key]={row:1,lines:[label],s:Math.min(.5,.86*q/mw(label))};
-  const words=label.split(' ');let s=.3,lines;
+  const words=label.split(' ');
+  if(q>2){ // a bar: one line, or two when that gives bigger lettering
+    let best={row:1,lines:[label],s:Math.min(.5,.84*q/mw(label))};
+    for(let k=1;k<words.length;k++){const l=[words.slice(0,k).join(' '),words.slice(k).join(' ')],z=Math.min(.42,.84*q/Math.max(...l.map(mw)));if(z>best.s*1.05)best={row:1,lines:l,s:z}}
+    return cache[key]=best}
+  let s=.3,lines;
   for(;s>.08;s-=.008){lines=[];let l='';for(const w of words){const x=l?l+' '+w:w;if(l&&mw(x)*s>.86*q){lines.push(l);l=w}else l=x}lines.push(l);
     if(lines.every(x=>mw(x)*s<=.86*q)&&lines.length*s*1.08<=.8)break}
   return cache[key]={lines,s};
 }
 function path(w,h,c){cx.beginPath();cx.moveTo(-w/2,-h/2);cx.lineTo(w/2,-h/2);cx.lineTo(w/2,h/2-c);cx.quadraticCurveTo(w/2-c*.35,h/2-c*.35,w/2-c,h/2);cx.lineTo(-w/2,h/2);cx.closePath()}
 function draw(s,n,G){
-  if(s.y<-s.h||s.y>CH+s.h||s.x<-s.w||s.x>W+s.w)return;
+  if(s.al<.01||s.y<-s.h||s.y>CH+s.h||s.x<-s.w||s.x>W+s.w)return;
   const c=Math.min(s.w,s.h)*.17,fl=Math.cos(s.flip||0),tint=mix(n.c,s.tc||[255,224,74],s.tint);
   let col=mix(tint,G,s.dim);if(fl<0)col=mix(col,G,.28);
   cx.save();cx.translate(s.x,s.y);cx.rotate(s.r);cx.scale(Math.max(Math.abs(fl),.03),1);
-  if(s.fill<1){cx.globalAlpha=1-s.fill;cx.strokeStyle='#fff';cx.lineWidth=2;path(s.w-2,s.h-2,c);cx.stroke()}
+  if(s.fill<1){cx.globalAlpha=(1-s.fill)*s.al;cx.strokeStyle='#fff';cx.lineWidth=2;path(s.w-2,s.h-2,c);cx.stroke()}
   if(s.fill>0){
-    if(s.dim<.6){cx.globalAlpha=.3*s.fill*(1-s.dim);cx.fillStyle='#04072e';cx.save();cx.translate(c*.28,c*.42);path(s.w,s.h,c*.4);cx.fill();cx.restore()}
-    cx.globalAlpha=s.fill;cx.fillStyle=rgb(col);path(s.w,s.h,c);cx.fill();
+    if(s.dim<.6){cx.globalAlpha=.3*s.fill*(1-s.dim)*s.al;cx.fillStyle='#000';cx.save();cx.translate(c*.28,c*.42);path(s.w,s.h,c*.4);cx.fill();cx.restore()}
+    cx.globalAlpha=s.fill*s.al;cx.fillStyle=rgb(col);path(s.w,s.h,c);cx.fill();
     cx.fillStyle=rgb(mix(col,G,.3));cx.beginPath();cx.moveTo(s.w/2,s.h/2-c);cx.quadraticCurveTo(s.w/2-c*.35,s.h/2-c*.35,s.w/2-c,s.h/2);cx.lineTo(s.w/2-c*.92,s.h/2-c*.92);cx.closePath();cx.fill();
   }
-  const la=s.lab*s.fill*cl((Math.max(s.w,s.h)-44)/14)*(1-s.dim);
+  const la=s.al*s.lab*s.fill*cl((Math.max(s.w,s.h)-30)/10)*(1-s.dim);
   if(la>.02&&fl>0){
     const L=layout(n.label,Math.round(s.w/s.h*2)/2),z=L.s*s.h/40;
-    cx.globalAlpha=la;cx.fillStyle='#12163a';cx.font='700 40px Kalam,"Comic Sans MS",cursive';cx.textBaseline='middle';cx.textAlign=L.row?'left':'center';
+    cx.globalAlpha=la;cx.fillStyle='#161616';cx.font='700 40px Kalam,"Comic Sans MS",cursive';cx.textBaseline='middle';cx.textAlign=L.row?'left':'center';
     cx.scale(z,z);L.lines.forEach((x,i)=>cx.fillText(x,L.row?(-s.w/2+s.h*.36)/z:0,(i-(L.lines.length-1)/2)*43+4));
   }
   cx.restore();
@@ -346,7 +354,7 @@ function dots(G,y,t){ // the whiteboard's own dot grid pans as you scroll
 }
 // Links between notes, drawn from their live positions
 function links(f,v,p,t,st){
-  if(f==='look'&&v>0){const o=phone(),e=o.w*.11;cx.save();cx.globalAlpha=v*.22;cx.fillStyle='#04072e';cx.beginPath();cx.roundRect(o.x,o.y,o.w,o.h,e);cx.fill();
+  if(f==='look'&&v>0){const o=phone(),e=o.w*.11;cx.save();cx.globalAlpha=v*.22;cx.fillStyle='#000';cx.beginPath();cx.roundRect(o.x,o.y,o.w,o.h,e);cx.fill();
     cx.globalAlpha=v;cx.strokeStyle='#fff';cx.lineWidth=Math.max(3,o.w*.018);cx.stroke();cx.fillStyle='#fff';cx.beginPath();cx.roundRect(o.x+o.w*.37,o.y+o.h*.035,o.w*.26,o.h*.018,o.h*.009);cx.roundRect(o.x+o.w*.32,o.y+o.h*.955,o.w*.36,o.h*.008,o.h*.004);cx.fill();cx.restore();return}
   if(v<=0||!'ba pay data ai'.includes(f))return;
   const g={ba:0,pay:2,data:3,ai:4}[f],P=N.filter(n=>n.g===g).map(n=>st[n.i]);
@@ -357,7 +365,7 @@ function links(f,v,p,t,st){
   seg.forEach(([a,b],i)=>{const q=f==='data'?(t*.45+i*.37)%1:(t*1.1%seg.length)-i;if(q<0||q>1||calmQ.matches)return;cx.beginPath();cx.arc(lp(a.x,b.x,q),lp(a.y,b.y,q),Math.max(6,M*.011),0,7);cx.fill()});
   cx.restore();
 }
-const D={r:0,dim:0,fill:1,lab:1,tint:0,z:0},KEYS=['x','y','w','h','r','dim','fill','lab','tint','z'];
+const D={r:0,al:1,dim:0,fill:1,lab:1,tint:0,z:0},KEYS=['x','y','w','h','r','al','dim','fill','lab','tint','z'];
 
 // ---------- Frame loop
 let cur=null,mx=0,my=0,tx=0,ty=0,t0=0,last=0;
@@ -394,8 +402,6 @@ function frame(now){
 }
 addEventListener('pointermove',e=>{if(e.pointerType!=='touch'){mx=e.clientX/W-.5;my=e.clientY/H-.5}},{passive:true});
 const sizeWatch=new ResizeObserver(measure);sizeWatch.observe(document.body);sizeWatch.observe(cv);
-const themeWatch=new MutationObserver(measure);themeWatch.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
-darkQ.addEventListener('change',measure);
 document.fonts?.load('700 40px Kalam').then(()=>{for(const k in cache)delete cache[k];measure()}).catch(()=>{});
 measure();requestAnimationFrame(frame);
 }
